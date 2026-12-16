@@ -1,0 +1,42 @@
+[
+  {
+    "intent": "password_reset",
+    "question": "How do I reset my password?",
+    "answer": "Click 'Forgot Password' on the login screen, enter your registered email, and follow the reset link sent to your inbox."
+  },
+  {
+    "intent": "free_trial",
+    "question": "Is there a free trial available?",
+    "answer": "Yes! We offer a 14-day free trial with full access to all Pro features—no credit card required."
+  },
+  {
+    "intent": "billing_cancel",
+    "question": "How can I cancel my subscription?",
+    "answer": "Go to Account Settings > Billing, and click 'Cancel Subscription'. You will retain access until the end of your current billing cycle."
+  },
+  {
+    "intent": "offline_mode",
+    "question": "Does the app work offline?",
+    "answer": "Yes, you can view and edit your saved projects offline. Changes will automatically sync once you reconnect to the internet."
+  },
+  {
+    "intent": "data_export",
+    "question": "How do I export my data?",
+    "answer": "Navigate to Settings > Data Management and choose your preferred export format (CSV, JSON, or PDF)."
+  },
+  {
+    "intent": "data_security",
+    "question": "Is my personal data secure?",
+    "answer": "All user data is encrypted using AES-256 at rest and TLS 1.3 in transit. We never sell your information to third parties."
+  },
+  {
+    "intent": "team_sharing",
+    "question": "Can I share my account with team members?",
+    "answer": "Individual plans are for one user, but you can upgrade to our Team Plan to invite up to 10 collaborators."
+  },
+  {
+    "intent": "supported_platforms",
+    "question": "What devices and platforms are supported?",
+    "answer": "Our app is available on Web, Windows, macOS, iOS, and Android."
+  }
+]
